@@ -1,0 +1,30 @@
+Java cô đọng cho Automation
+
+1. Biến hay dùng:
+- String
+- int
+- boolean
+
+2. Cú pháp quan trọng:
+- if / else
+- for
+- method
+- class / object
+- constructor
+- ArrayList
+- HashMap
+- try / catch
+
+3. Mindset:
+- Học để đọc code Selenium/TestNG
+- Không cần học Java quá rộng lúc đầu
+- Ưu tiên OOP + String + collections
+
+4. Công thức nhớ:
+Automation code = object + method + boolean verify + list data
+
+Ví dụ:
+LoginPage page = new LoginPage();
+page.enterUsername("admin");
+page.enterPassword("123456");
+page.clickLogin();
